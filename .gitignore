@@ -1,0 +1,111 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node.js (for frontend)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.eslintcache
+
+# Build outputs
+frontend/dist/
+frontend/build/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Project specific
+*.xlsx
+*.xls
+*.csv
+exported_schedule.xlsx
+exported.xlsx
+course_groups_index.json
+groups.json
+updated_groups.json
+schedule.json
+generate_payload.json
+comprehensive_payload.json
+
+# Temporary analysis files
+debug_*.py
+analyze_*.py
+advanced_span_detection.py
+analyze_excel_alternative.py
+comprehensive_payload.json
+cross_reference_spans.py
+debug_merged_cells.py
+debug_spans.py
+intelligent_span_detection.py
+simple_excel_reader.py
+timetable_inspector.py
+analyze_span_patterns.py
+2016_.csv

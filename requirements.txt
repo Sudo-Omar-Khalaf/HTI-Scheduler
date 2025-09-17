@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+openpyxl
+python-multipart
+pydantic
+xlsxwriter
+pytest
+httpx
